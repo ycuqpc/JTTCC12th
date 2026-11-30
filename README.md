@@ -112,7 +112,8 @@ Chair: **TBA**
 | 17:55 | 18:05 | **Sutthiphan Vajirakaphan** (Chulalongkorn University, Thailand)<br>AEM Hybrid Electrolyser |
 | 18:05 | 18:15 | **Chirasuta Chitchong** (Chulalongkorn University, Thailand)<br>Waste-to-Value Electrooxidation Coupled with Hydrogen Production |
 | 18:15 | 18:25 | **Thanathrid Wongchotsathit** (Chulalongkorn University, Thailand)<br>On-Demand Hydrogen Production via LED-Powered Electrolyte-Free Photocatalytic Water Splitting |
-| 18:25 | 18:35 | **Addisan Leungmekul** (Thammasat University, Thailand)<br>Computational Analysis of Gas Phase Oxygen Binding in Positively Charged 3<i>d</i> Transition Metal with Carbon Dioxide |
+| 18:25 | 18:35 | **Methichai Pratchayanupat** (Chulalongkorn University, Thailand)<br>Effects of Flue-Gas Impurities on CO<sub>2</sub> and H<sub>2</sub> Activation at the ZnO/Cu Interface: A DFT Study of Methanol Synthesis from Waste Incineration |
+| 18:35 | 18:45 | **Addisan Leungmekul** (Thammasat University, Thailand)<br>Computational Analysis of Gas Phase Oxygen Binding in Positively Charged 3<i>d</i> Transition Metal with Carbon Dioxide |
 
 <!--
 <div style="text-align:left;">
@@ -133,8 +134,8 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 18:35 | 18:40 | **Group Photo (Day 1)** |
-| 18:40 | 21:00 | **Conference Mixer** |
+| 18:45 | 18:50 | **Group Photo (Day 1)** |
+| 18:50 | 21:00 | **Conference Mixer** |
 
 <!--
 <div style="text-align:left;">
@@ -236,8 +237,8 @@ Chair: **TBA**
 | :---: | :---: | :------ |
 | 15:15 | 15:40 | **Siriporn Jungsuttiwong** (Ubon Rathchathani University, Thailand)<br>Bridging Experiment and Theory for Next-Generation Energy Conversion and Storage Materials: Toward Climate Solutions |
 | 15:40 | 16:05 | **Yuthana Tantirungrotechai** (Thammasat University, Thailand)<br>Bridging Experiment and Simulation in Aptamer Design: Structure, Dynamics, and Interactions |
-| 16:05 | 16:30 | **Panichakorn Jaiyong** (Thammasat University, Thailand)<br><i>TBA</i> |
-| 16:30 | 16:55 | **Azusa Muraoka** (Japan Women’s University, Japan)<br><i>TBA</i> |
+| 16:05 | 16:30 | **Panichakorn Jaiyong** (Thammasat University, Thailand)<br>Scalable Quantum Chemical Modelling of Noncovalent Interactions and Binding Free Energies for Rational Drug Design |
+| 16:30 | 16:55 | **Azusa Muraoka** (Japan Women’s University, Japan)<br>Fostering Young Researchers and Promoting Japan–Thailand International Research Collaboration |
 
 <!--
 <div style="text-align:left;">
@@ -297,11 +298,18 @@ Chair: **TBA**
 | P5 | **Masanari Natsume** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P6 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>MMolecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P7 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
-| P8 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br><i>TBA</i> |
+| P8 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
 | P9 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
 | P10 | **Nanami Suzuki** (Japan Women's University, Japan)<br><i>TBA</i> |
 | P11 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
 | P12 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P13 | **Nanako Uchida** (Yokohama City University, Japan)<br>Temperature-Dependent Hyperfine Coupling Constants in Muoniated and Parent Ethyl Radicals |
+| P14 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P15 | **Luyao Huang** (University of Tsukuba, Japan)<br>From Host Locking to Solvent Gating: Understanding Phenylene Flipping in Pillar[5]arenes |
+| P16 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
+| P17 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
+| P18 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br><i>TBA</i> |
+
 
 <br><br>
 
