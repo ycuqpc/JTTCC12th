@@ -296,7 +296,7 @@ Chair: **TBA**
 | P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br><i>TBA</i> |
 | P4 | **Kanami Saito** (Japan Women's University, Japan)<br><i>TBA</i> |
 | P5 | **Masanari Natsume** (Yokohama City University, Japan)<br><i>TBA</i> |
-| P6 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>MMolecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
+| P6 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P7 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
 | P8 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
 | P9 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
@@ -309,6 +309,8 @@ Chair: **TBA**
 | P16 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
 | P17 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
 | P18 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P19 | **Ryosuke Noda** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P20 | **Kodai Inoue** (Yokohama City University, Japan)<br>Development of Active Learning Method for Machine Learning Potentials to Accelerate Path-Integral Molecular Dynamics Simulations​ |
 
 
 <br><br>
