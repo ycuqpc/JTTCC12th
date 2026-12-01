@@ -4,11 +4,13 @@
 # Registration
 
 Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvwz0DNBx)</b>.
+<!--
 <b>We are now calling for contributed poster presenters.</b>
+-->
 <br>
 
 <b>Registration deadline</b><br>
-• for a contributed poster presenter: 30 November 2026<br>
+<s>• for a contributed poster presenter: 30 November 2026</s> <b>[Closed]</b><br>
 • for all participants: 11 December 2026<br>
 <br>
 <b>Registration fees:</b><br>
