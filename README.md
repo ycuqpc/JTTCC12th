@@ -194,7 +194,7 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 11:00 | 11:25 | **Taro Udagawa** (Gifu University, Japan)<br><i>TBA</i> |
+| 11:00 | 11:25 | **Taro Udagawa** (Gifu University, Japan)<br>Origin of Divergent H/D Isotope Effects on <sup>31</sup>P NMR Chemical Shifts in Ferrocene Derivatives: A Multicomponent DFT Study |
 | 11:25 | 11:50 | **Kazuaki Kuwahata** (Institute of Science Tokyo, Japan)<br>Theoretical Study of Muoniated Molecules Using PIMD: Importance of Multidimensional Quantum Effects |
 | 11:50 | 12:15 | **Soungmin Bae** (Gifu University, Japan)<br>Nuclear Quantum Effects on Collective Lattice Dynamics and Negative Thermal Expansion |
 | 12:15 | 13:15 | **Lunch Break (60 min.)** |
