@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is still provisional, and is subject to change.<br>
+The timetable is almost fixed, but it is subject to change.<br>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -237,7 +237,7 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 15:15 | 15:40 | **Siriporn Jungsuttiwong** (Ubon Rathchathani University, Thailand)<br>Bridging Experiment and Theory for Next-Generation Energy Conversion and Storage Materials: Toward Climate Solutions |
+| 15:15 | 15:40 | **Siriporn Jungsuttiwong** (Ubon Ratchathani University, Thailand)<br>Bridging Experiment and Theory for Next-Generation Energy Conversion and Storage Materials: Toward Climate Solutions |
 | 15:40 | 16:05 | **Yuthana Tantirungrotechai** (Thammasat University, Thailand)<br>Bridging Experiment and Simulation in Aptamer Design: Structure, Dynamics, and Interactions |
 | 16:05 | 16:30 | **Panichakorn Jaiyong** (Thammasat University, Thailand)<br>Scalable Quantum Chemical Modelling of Noncovalent Interactions and Binding Free Energies for Rational Drug Design |
 | 16:30 | 16:55 | **Azusa Muraoka** (Japan Women’s University, Japan)<br>Fostering Young Researchers and Promoting Japan–Thailand International Research Collaboration |
@@ -298,26 +298,24 @@ Chair: **TBA**
 | P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br><i>TBA</i> |
 | P4 | **Kanami Saito** (Japan Women's University, Japan)<br><i>TBA</i> |
 | P5 | **Masanari Natsume** (Yokohama City University, Japan)<br><i>TBA</i> |
-| P6 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
-| P7 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
-| P8 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
-| P9 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
-| P10 | **Nanami Suzuki** (Japan Women's University, Japan)<br><i>TBA</i> |
-| P11 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
-| P12 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br><i>TBA</i> |
-| P13 | **Nanako Uchida** (Yokohama City University, Japan)<br>Temperature-Dependent Hyperfine Coupling Constants in Muoniated and Parent Ethyl Radicals |
-| P14 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P6 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
+| P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br><i>TBA</i> |
+| P9 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
+| P10 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
+| P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P13 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
+| P14 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
 | P15 | **Luyao Huang** (University of Tsukuba, Japan)<br>From Host Locking to Solvent Gating: Understanding Phenylene Flipping in Pillar[5]arenes |
-| P16 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
-| P17 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
-| P18 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br><i>TBA</i> |
-| P19 | **Ryosuke Noda** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P16 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
+| P17 | **Yutaro Kozaki** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P18 | **Nanako Uchida** (Yokohama City University, Japan)<br>Temperature-Dependent Hyperfine Coupling Constants in Muoniated and Parent Ethyl Radicals |
+| P19 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
 | P20 | **Kodai Inoue** (Yokohama City University, Japan)<br>Development of Active Learning Method for Machine Learning Potentials to Accelerate Path-Integral Molecular Dynamics Simulations​ |
-
+| P21 | **Ryosuke Noda** (Yokohama City University, Japan)<br><i>TBA</i> |
 
 <br><br>
-
-
 
 
 <!--
