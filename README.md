@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change.<br>
+The timetable is almost fixed, but it is subject to change. (Last update: 5 Dec 2026)<br>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -159,12 +159,12 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 9:30 | 9:40 | **Opening Remarks**<br>by **Masaru Tachibana** (Vice president, Professor of Graduate School of NanoBioScience, Yokohama City University, Japan) |
+| 9:30 | 9:40 | **Opening Remarks**<br>by **Masanori Tachikawa** (Dean, Professor of Graduate School of NanoBioScience, Yokohama City University, Japan) |
 | 9:40 | 9:50 | **Welcome Speech**<br>by **Mitsunori Ikeguchi** (Vice president, Professor of Graduate School of Medical Life Science, Yokohama City University, Japan) |
 
 <!--
 <div style="text-align:left;">
-  <img src="./tachibana.jpg" style="width:30%;">
+  <img src="./tachikawa2.jpg" style="width:30%;">
   <img src="./ikeguchi.jpg" style="width:30%;">
 </div>
 <br>
@@ -262,7 +262,7 @@ Chair: **TBA**
 
 <!--
 <div style="text-align:left;">
-  <img src="./tachikawa2.jpg" style="width:30%;">
+  <img src="./tachikawa3.jpg" style="width:30%;">
 </div>
 <br>
 -->
