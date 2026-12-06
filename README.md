@@ -295,10 +295,10 @@ Chair: **TBA**
 | :---: | :---- |
 | P1 | **Ken Inoue** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P2 | **Saho Kobayashi** (Japan Women’s University, Japan)<br>Interpretable Machine Learning for Band Gap Prediction and Structural Analysis of 2D Perovskites |
-| P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br><i>TBA</i> |
+| P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br>ESM–RISM Analysis of the Electrode–Electrolyte Interface in Lithium Salt Electrolytes |
 | P4 | **Kanami Saito** (Japan Women's University, Japan)<br><i>TBA</i> |
 | P5 | **Masanari Natsume** (Yokohama City University, Japan)<br><i>TBA</i> |
-| P6 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P6 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br>Identification of Putative Cellulose Synthase Gene <i>xcsA2</i> Required for c-di-GMP-Induced Biofilm Formation in <i>S. elongatus</i> |
 | P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br><i>TBA</i> |
 | P9 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
@@ -313,7 +313,8 @@ Chair: **TBA**
 | P18 | **Nanako Uchida** (Yokohama City University, Japan)<br>Temperature-Dependent Hyperfine Coupling Constants in Muoniated and Parent Ethyl Radicals |
 | P19 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
 | P20 | **Kodai Inoue** (Yokohama City University, Japan)<br>Development of Active Learning Method for Machine Learning Potentials to Accelerate Path-Integral Molecular Dynamics Simulations​ |
-| P21 | **Ryosuke Noda** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P21 | **Ryosuke Noda** (Yokohama City University, Japan)<br>Development of a Path Integral Hybrid Monte Carlo Method Combining Machine Learning Potentials with Density Functional Theory Calculations |
+| P22 | **Ayama Tokuyasu** (Yokohama City University, Japan)<br><i>TBA</i> |
 
 <br><br>
 
