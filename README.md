@@ -217,7 +217,7 @@ Chair: **TBA**
 | 13:15 | 13:40 | **Tetsuya Taketsugu** (Hokkaido University, Japan)<br>Exploring Chemical Reactions: From Reaction Pathways to Molecular Dynamics |
 | 13:40 | 14:05 | **Nawee Kungwan** (Chiang Mai University, Thailand)<br>Nuclear Quantum Effects on Hydrogen Bonds in Protonated Clusters of Water, Hydrogen Sulfide, and Hydrogen Sulfide–Water |
 | 14:05 | 14:30 | **Kohki Oka** (Tohoku University, Japan)<br>Organic Energy Materials Towards Zero Carbon |
-| 14:30 | 14:55 | **Chanon Pornrungroj** (Chulalongkorn University, Thailand)<br><i>TBA</i> |
+| 14:30 | 14:55 | **Chanon Pornrungroj** (Chulalongkorn University, Thailand)<br>Photons and Resources Management for Solar-to-Fuels Conversion |
 | 14:55 | 15:15 | **Coffee Break (20 min.)** |
 
 <!--
