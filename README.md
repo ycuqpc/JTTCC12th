@@ -305,7 +305,7 @@ Chair: **TBA**
 | P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br>Analysis of Sumanene Dimer Behavior in Different Solvents Using Molecular Dynamics Simulations |
 | P9 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
-| P10 | <s>**Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins</s><br><i>Moved to Oral Session 1-4 (Day 1)</i> |
+| P10 | <s><b>Cao Tri Vu</b> (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins</s><br><i>Moved to Oral Session 1-4 (Day 1)</i> |
 | P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br>Developing a Comparative Multimodal Framework for the Analysis of Uncertainty Negotiation in Simulated Medical Team Communication |
 | P13 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
