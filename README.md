@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change. (Last update: 7 Dec 2026)<br>
+The timetable is almost fixed, but it is subject to change. (Last update: 8 Dec 2026)<br>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -116,6 +116,7 @@ Chair: **TBA**
 | 18:15 | 18:25 | **Thanathrid Wongchotsathit** (Chulalongkorn University, Thailand)<br>On-Demand Hydrogen Production via LED-Powered Electrolyte-Free Photocatalytic Water Splitting |
 | 18:25 | 18:35 | **Methichai Pratchayanupat** (Chulalongkorn University, Thailand)<br>Effects of Flue-Gas Impurities on CO<sub>2</sub> and H<sub>2</sub> Activation at the ZnO/Cu Interface: A DFT Study of Methanol Synthesis from Waste Incineration |
 | 18:35 | 18:45 | **Addisan Leungmekul** (Thammasat University, Thailand)<br>Computational Analysis of Gas Phase Oxygen Binding in Positively Charged 3<i>d</i> Transition Metal with Carbon Dioxide |
+| 18:45 | 18:55 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
 
 <!--
 <div style="text-align:left;">
@@ -128,6 +129,8 @@ Chair: **TBA**
   <img src="./chitchong.jpg" style="width:30%; margin-bottom: 5px;">
 <br>
   <img src="./wongchotsathit.jpg" style="width:30%;">
+  <img src="./Leungmekul.jpg" style="width:30%;">
+  <img src="./Vu.jpg" style="width:30%;">
 </div>
 <br>
 -->
@@ -136,8 +139,8 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 18:45 | 18:50 | **Group Photo (Day 1)** |
-| 18:50 | 21:00 | **Conference Mixer** |
+| 18:55 | 19:00 | **Group Photo (Day 1)** |
+| 19:00 | 21:00 | **Conference Mixer** |
 
 <!--
 <div style="text-align:left;">
@@ -302,7 +305,7 @@ Chair: **TBA**
 | P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br>Analysis of Sumanene Dimer Behavior in Different Solvents Using Molecular Dynamics Simulations |
 | P9 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
-| P10 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
+| P10 | <s>**Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins</s><br><i>Moved to Oral Session 1-4 (Day 1)</i> |
 | P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br>Developing a Comparative Multimodal Framework for the Analysis of Uncertainty Negotiation in Simulated Medical Team Communication |
 | P13 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
