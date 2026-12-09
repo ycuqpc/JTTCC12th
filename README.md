@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change. (Last update: 8 Dec 2026)<br>
+The timetable is almost fixed, but it is subject to change. (Last update: 9 Dec 2026)<br>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -296,7 +296,7 @@ Chair: **TBA**
 
 | Poster No. |  |
 | :---: | :---- |
-| P1 | **Ken Inoue** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P1 | **Ken Inoue** (Yokohama City University, Japan)<br>Facile Synthesis of Fluorescent Carbon Dots from Fullerene C<sub>60</sub> via Thermal Oxidation |
 | P2 | **Saho Kobayashi** (Japan Women’s University, Japan)<br>Interpretable Machine Learning for Band Gap Prediction and Structural Analysis of 2D Perovskites |
 | P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br>ESM–RISM Analysis of the Electrode–Electrolyte Interface in Lithium Salt Electrolytes |
 | P4 | **Kanami Saito** (Japan Women's University, Japan)<br>First-Principles Study of Alkyl Chain-Length Effects on the Structural, Electronic, and Optical Properties of Sn-Based 2D Perovskites |
@@ -304,7 +304,7 @@ Chair: **TBA**
 | P6 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br>Identification of Putative Cellulose Synthase Gene <i>xcsA2</i> Required for c-di-GMP-Induced Biofilm Formation in <i>S. elongatus</i> |
 | P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br>Analysis of Sumanene Dimer Behavior in Different Solvents Using Molecular Dynamics Simulations |
-| P9 | **Yuna Baba** (Japan Women’s University, Japan)<br><i>TBA</i> |
+| P9 | **Yuna Baba** (Japan Women’s University, Japan)<br>First-Principles Study of the Electronic Structure of Sn-Based Perovskites with SrF<sub>2</sub> and SrI<sub>2</sub> Additives |
 | P10 | <s><b>Cao Tri Vu</b> (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins</s><br><i>Moved to Oral Session 1-4 (Day 1)</i> |
 | P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br>Developing a Comparative Multimodal Framework for the Analysis of Uncertainty Negotiation in Simulated Medical Team Communication |
@@ -312,7 +312,7 @@ Chair: **TBA**
 | P14 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
 | P15 | **Luyao Huang** (University of Tsukuba, Japan)<br>From Host Locking to Solvent Gating: Understanding Phenylene Flipping in Pillar[5]arenes |
 | P16 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
-| P17 | **Yutaro Kozaki** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P17 | **Yutaro Kozaki** (Yokohama City University, Japan)<br>A Study on the Efficacy of Oxygen Carriers in Cell Culture |
 | P18 | **Nanako Uchida** (Yokohama City University, Japan)<br>Temperature-Dependent Hyperfine Coupling Constants in Muoniated and Parent Ethyl Radicals |
 | P19 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
 | P20 | **Kodai Inoue** (Yokohama City University, Japan)<br>Development of Active Learning Method for Machine Learning Potentials to Accelerate Path-Integral Molecular Dynamics Simulations​ |
