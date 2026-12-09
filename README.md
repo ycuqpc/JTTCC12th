@@ -88,9 +88,9 @@ Chair: **TBA**
 | Start | End   |         |
 | :---: | :---: | :------ |
 | 15:50 | 16:15 | **Seiji Mori** (Ibaraki University, Japan)<br>Computational Research Developed Through Academic Partnerships with Thailand and Other Countries |
-| 16:15 | 16:40 | **Kei Terayama** (Yokohama City University, Japan)<br>Exploring Cross-Domain Ideas for Materials Research with Large Language Models |
-| 16:40 | 17:05 | **David S. Rivera Rocabado** (Osaka Metropolitan University, Japan)<br>Understanding and Predicting Catalytic Properties with the Electronic Structure Decomposition Approach |
-| 17:05 | 17:15 | **Coffee Break (10 min.)** |
+| <s>16:15</s> | <s>16:40</s> | <s><b>Kei Terayama</b> (Yokohama City University, Japan)<br>Exploring Cross-Domain Ideas for Materials Research with Large Language Models</s><br><i>(Cancelled due to poor health)</i>  |
+| 16:15 | 16:40 | **David S. Rivera Rocabado** (Osaka Metropolitan University, Japan)<br>Understanding and Predicting Catalytic Properties with the Electronic Structure Decomposition Approach |
+| 16:40 | 16:50 | **Coffee Break (10 min.)** |
 
 <!--
 <div style="text-align:left;">
@@ -107,16 +107,12 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 17:15 | 17:25 | **Thanapat Charoenkitkaset** (Chiang Mai University, Thailand)<br>Single Benzene Fluorophores: Computational Approach Towards Compact Near-Infrared Dyes for Biosensing and Bioimaging |
-| 17:25 | 17:35 | **Phitchayatida Promdee** (Ubon Ratchathani University, Thailand)<br>Unveiling the Role of Metal Dopants in NiOOH for Ethylene Glycol Electrooxidation Toward Formate Production |
-| 17:35 | 17:45 | **Jiraprapa Kanlana** (Ubon Ratchathani University, Thailand)<br>First-Principles Study of Na Adsorption and Diffusion in MXene/MOF Heterostructures for Sodium-Ion Batteries |
-| 17:45 | 17:55 | **Chadapa Koonperm** (Ubon Ratchathani University, Thailand)<br>Design and Investigation of Integrative Catalytic Pairs on Biphenylene for Electrochemical Urea Synthesis from Carbon Dioxide and Nitrate; Density Functional Theory Study |
-| 17:55 | 18:05 | **Sutthiphan Vajirakaphan** (Chulalongkorn University, Thailand)<br>AEM Hybrid Electrolyser |
-| 18:05 | 18:15 | **Chirasuta Chitchong** (Chulalongkorn University, Thailand)<br>Waste-to-Value Electrooxidation Coupled with Hydrogen Production |
-| 18:15 | 18:25 | **Thanathrid Wongchotsathit** (Chulalongkorn University, Thailand)<br>On-Demand Hydrogen Production via LED-Powered Electrolyte-Free Photocatalytic Water Splitting |
-| 18:25 | 18:35 | **Methichai Pratchayanupat** (Chulalongkorn University, Thailand)<br>Effects of Flue-Gas Impurities on CO<sub>2</sub> and H<sub>2</sub> Activation at the ZnO/Cu Interface: A DFT Study of Methanol Synthesis from Waste Incineration |
-| 18:35 | 18:45 | **Addisan Leungmekul** (Thammasat University, Thailand)<br>Computational Analysis of Gas Phase Oxygen Binding in Positively Charged 3<i>d</i> Transition Metal with Carbon Dioxide |
-| 18:45 | 18:55 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
+| 16:50 | 17:00 | **Thanapat Charoenkitkaset** (Chiang Mai University, Thailand)<br>Single Benzene Fluorophores: Computational Approach Towards Compact Near-Infrared Dyes for Biosensing and Bioimaging |
+| 17:00 | 17:10 | **Phitchayatida Promdee** (Ubon Ratchathani University, Thailand)<br>Unveiling the Role of Metal Dopants in NiOOH for Ethylene Glycol Electrooxidation Toward Formate Production |
+| 17:10 | 17:20 | **Jiraprapa Kanlana** (Ubon Ratchathani University, Thailand)<br>First-Principles Study of Na Adsorption and Diffusion in MXene/MOF Heterostructures for Sodium-Ion Batteries |
+| 17:20 | 17:30 | **Chadapa Koonperm** (Ubon Ratchathani University, Thailand)<br>Design and Investigation of Integrative Catalytic Pairs on Biphenylene for Electrochemical Urea Synthesis from Carbon Dioxide and Nitrate; Density Functional Theory Study |
+| 17:30 | 17:40 | **Cao Tri Vu** (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins |
+| 17:40 | 17:50 | **Coffee Break (10 min.)** |
 
 <!--
 <div style="text-align:left;">
@@ -125,12 +121,31 @@ Chair: **TBA**
   <img src="./kanlana.jpg" style="width:30%; margin-bottom: 5px;">
 <br>
   <img src="./koonperm.jpg" style="width:30%; margin-bottom: 5px;">
+  <img src="./vu.jpg" style="width:30%;">
+</div>
+<br>
+-->
+
+#### Oral Session 1-5
+
+Chair: **TBA**
+
+| Start | End   |         |
+| :---: | :---: | :------ |
+| 17:50 | 18:00 | **Sutthiphan Vajirakaphan** (Chulalongkorn University, Thailand)<br>AEM Hybrid Electrolyser |
+| 18:00 | 18:10 | **Chirasuta Chitchong** (Chulalongkorn University, Thailand)<br>Waste-to-Value Electrooxidation Coupled with Hydrogen Production |
+| 18:10 | 18:20 | **Thanathrid Wongchotsathit** (Chulalongkorn University, Thailand)<br>On-Demand Hydrogen Production via LED-Powered Electrolyte-Free Photocatalytic Water Splitting |
+| 18:20 | 18:30 | **Methichai Pratchayanupat** (Chulalongkorn University, Thailand)<br>Effects of Flue-Gas Impurities on CO<sub>2</sub> and H<sub>2</sub> Activation at the ZnO/Cu Interface: A DFT Study of Methanol Synthesis from Waste Incineration |
+| 18:30 | 18:40 | **Addisan Leungmekul** (Thammasat University, Thailand)<br>Computational Analysis of Gas Phase Oxygen Binding in Positively Charged 3<i>d</i> Transition Metal with Carbon Dioxide |
+
+<!--
+<div style="text-align:left;">
   <img src="./vajirakaphan.jpg" style="width:30%; margin-bottom: 5px;">
   <img src="./chitchong.jpg" style="width:30%; margin-bottom: 5px;">
-<br>
   <img src="./wongchotsathit.jpg" style="width:30%;">
-  <img src="./Leungmekul.jpg" style="width:30%;">
-  <img src="./Vu.jpg" style="width:30%;">
+<br>
+  <img src="./pratchayanupat.jpg" style="width:30%;">
+  <img src="./leungmekul.jpg" style="width:30%;">
 </div>
 <br>
 -->
@@ -139,8 +154,8 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 18:55 | 19:00 | **Group Photo (Day 1)** |
-| 19:00 | 21:00 | **Conference Mixer** |
+| 18:40 | 18:45 | **Group Photo (Day 1)** |
+| 18:45 | 21:00 | **Conference Mixer** |
 
 <!--
 <div style="text-align:left;">
