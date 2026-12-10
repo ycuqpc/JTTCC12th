@@ -333,7 +333,8 @@ Chair: **TBA**
 | P19 | **Yachen Zhao** (Yokohama City University, Japan)<br>Comprehensive Band-Gap Study of In<sub>x</sub>Ga<sub>1−x</sub>N Based on Density Functional Theory |
 | P20 | **Kodai Inoue** (Yokohama City University, Japan)<br>Development of Active Learning Method for Machine Learning Potentials to Accelerate Path-Integral Molecular Dynamics Simulations​ |
 | P21 | **Ryosuke Noda** (Yokohama City University, Japan)<br>Development of a Path Integral Hybrid Monte Carlo Method Combining Machine Learning Potentials with Density Functional Theory Calculations |
-| P22 | **Ayama Tokuyasu** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P22 | **Ayama Tokuyasu** (Yokohama City University, Japan)<br>Quantification of Intracellular Physical Properties Based on Direct Stress Manipulation by Magnetic Tweezers |
+| P23 | **Hiroaki Oeda** (Yokohama City University, Japan)<br>Co-prediction of Membrane Proteins with Lipid Molecules Modulates AlphaFold 3 Membrane-Protein Structural Models |
 
 <br><br>
 
