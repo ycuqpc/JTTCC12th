@@ -44,7 +44,7 @@ The timetable is almost fixed, but it is subject to change. (Last update: 10 Dec
 
 #### Oral Session 1-1
 
-Chair: **TBA**
+Chair: **Siriporn Jungsuttiwong** (Ubon Ratchathani University, Thailand)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -64,7 +64,7 @@ Chair: **TBA**
 
 #### Oral Session 1-2
 
-Chair: **TBA**
+Chair: **Makito Takagi** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -84,7 +84,7 @@ Chair: **TBA**
 
 #### Oral Session 1-3
 
-Chair: **TBA**
+Chair: **Tomomi Shimazaki** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -104,7 +104,7 @@ Chair: **TBA**
 
 #### Oral Session 1-4
 
-Chair: **TBA**
+Chair: **Kaito Takahashi** (Thammasat University, Thailand)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -129,7 +129,7 @@ Chair: **TBA**
 
 #### Oral Session 1-5
 
-Chair: **TBA**
+Chair: **Yuthana Tantirungrotechai** (Thammasat University, Thailand)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -191,7 +191,7 @@ Chair: **TBA**
 
 #### Oral Session 2-1
 
-Chair: **TBA**
+Chair: **Masanori Tachikawa** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -209,7 +209,7 @@ Chair: **TBA**
 
 #### Oral Session 2-2
 
-Chair: **TBA**
+Chair: **Yukiumi Kita** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -229,7 +229,7 @@ Chair: **TBA**
 
 #### Oral Session 2-3
 
-Chair: **TBA**
+Chair: **Kenichiro Saita** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
@@ -252,7 +252,7 @@ Chair: **TBA**
 
 #### Oral Session 2-4
 
-Chair: **TBA**
+Chair: **Nawee Kungwan** (Chiang Mai University, Thailand)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
