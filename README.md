@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change. (Last update: 9 Dec 2026)<br>
+The timetable is almost fixed, but it is subject to change. (Last update: 10 Dec 2026)<br>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -87,7 +87,7 @@ Chair: **TBA**
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 15:50 | 16:15 | **Seiji Mori** (Ibaraki University, Japan)<br>Computational Research Developed Through Academic Partnerships with Thailand and Other Countries |
+| 15:50 | 16:15 | **Seiji Mori** (Ibaraki University, Japan)<br>Computational Studies on the Mechanisms of Enzymatic and Bio-Inspired Catalysis |
 | <s>16:15</s> | <s>16:40</s> | <s><b>Kei Terayama</b> (Yokohama City University, Japan)<br>Exploring Cross-Domain Ideas for Materials Research with Large Language Models</s><br><i>(Cancelled due to poor health)</i>  |
 | 16:15 | 16:40 | **David S. Rivera Rocabado** (Osaka Metropolitan University, Japan)<br>Understanding and Predicting Catalytic Properties with the Electronic Structure Decomposition Approach |
 | 16:40 | 16:50 | **Coffee Break (10 min.)** |
@@ -324,7 +324,7 @@ Chair: **TBA**
 | P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
 | P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br>Developing a Comparative Multimodal Framework for the Analysis of Uncertainty Negotiation in Simulated Medical Team Communication |
 | P13 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
-| P14 | **Lian Duan** (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials |
+| P14 | <s><b>Lian Duan</b> (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials</s><br><i>(Cancelled due to poor health)</i> |
 | P15 | **Luyao Huang** (University of Tsukuba, Japan)<br>From Host Locking to Solvent Gating: Understanding Phenylene Flipping in Pillar[5]arenes |
 | P16 | **Chinnipha Wannaphan** (Thammasat University, Thailand)<br>Virtual Screening of Bioactive Compounds from Thai Mushrooms as Potential ATG4B Inhibitors |
 | P17 | **Yutaro Kozaki** (Yokohama City University, Japan)<br>A Study on the Efficacy of Oxygen Carriers in Cell Culture |
