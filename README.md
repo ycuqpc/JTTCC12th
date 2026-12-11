@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change. (Last update: 10 Dec 2026)<br>
+The timetable is almost fixed, but it is subject to change. (Last update: 11 Dec 2026)<br>
 <b><a href="./JTTCC12_program_v20261210.pdf" target="_blank">Program PDF</a></b>
 
 ### Day 1 (Friday, 11 December 2026)<br>
@@ -322,7 +322,7 @@ Chair: **Nawee Kungwan** (Chiang Mai University, Thailand)
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br>Analysis of Sumanene Dimer Behavior in Different Solvents Using Molecular Dynamics Simulations |
 | P9 | **Yuna Baba** (Japan Women’s University, Japan)<br>First-Principles Study of the Electronic Structure of Sn-Based Perovskites with SrF<sub>2</sub> and SrI<sub>2</sub> Additives |
 | P10 | <s><b>Cao Tri Vu</b> (Thammasat University, Thailand)<br>Molecular Dynamics-Guided Rational Engineering of Cyan Fluorescent Proteins</s><br><i>Moved to Oral Session 1-4 (Day 1)</i> |
-| P11 | **Kai Travis** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P11 | **Kai Travis** (Yokohama City University, Japan)<br>An Attempt at Predicting Future Cytotoxicity Utilizing AI |
 | P12 | **Abdurrahman Sattouf** (Yokohama City University, Japan)<br>Developing a Comparative Multimodal Framework for the Analysis of Uncertainty Negotiation in Simulated Medical Team Communication |
 | P13 | **Watcharin Kumaeum** (Thammasat University, Thailand)<br>Assessment of Semiempirical Quantum Mechanical Methods: From Benchmark Dimer Interaction Energies to Protein–Ligand Binding Affinities |
 | P14 | <s><b>Lian Duan</b> (University of Tsukuba, Japan)<br>Light-Driven Charge Transfer in Functional Nanomaterials</s><br><i>(Cancelled due to poor health)</i> |
