@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is almost fixed, but it is subject to change. (Last update: 11 Dec 2026)<br>
+The timetable is subject to change. (Last update: 11 Dec 2026)<br>
 <b><a href="./JTTCC12_program_v20261211.pdf" target="_blank">Program PDF</a></b>
 
 ### Day 1 (Friday, 11 December 2026)<br>
@@ -316,7 +316,7 @@ Chair: **Nawee Kungwan** (Chiang Mai University, Thailand)
 | P2 | **Saho Kobayashi** (Japan Women’s University, Japan)<br>Interpretable Machine Learning for Band Gap Prediction and Structural Analysis of 2D Perovskites |
 | P3 | **Saki Tanaka** (Japan Women’s University, Japan)<br>ESM–RISM Analysis of the Electrode–Electrolyte Interface in Lithium Salt Electrolytes |
 | P4 | **Kanami Saito** (Japan Women's University, Japan)<br>First-Principles Study of Alkyl Chain-Length Effects on the Structural, Electronic, and Optical Properties of Sn-Based 2D Perovskites |
-| P5 | **Masanari Natsume** (Yokohama City University, Japan)<br><i>TBA</i> |
+| P5 | **Masanari Natsume** (Yokohama City University, Japan)<br>Cooling Switches the Preferred Conformer of the Deprotonated Formic Acid Dimer Anion: A Path-Integral Molecular Dynamics Study |
 | P6 | **Chihiro Yamaguchi** (Yokohama City University, Japan)<br>Identification of Putative Cellulose Synthase Gene <i>xcsA2</i> Required for c-di-GMP-Induced Biofilm Formation in <i>S. elongatus</i> |
 | P7 | **Thitipattra Buabanprom** (Thammasat University, Thailand)<br>Molecular Dynamics Simulation of Polysorbate 20-based Niosomes as Drug Delivery Systems |
 | P8 | **Nanami Suzuki** (Japan Women's University, Japan)<br>Analysis of Sumanene Dimer Behavior in Different Solvents Using Molecular Dynamics Simulations |
