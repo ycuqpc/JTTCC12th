@@ -209,7 +209,7 @@ Chair: **Masanori Tachikawa** (Yokohama City University, Japan)
 
 #### Oral Session 2-2
 
-Chair: **Yukiumi Kita** (Yokohama City University, Japan)
+Chair: **Yusuke Kanematsu** (Hiroshima University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
