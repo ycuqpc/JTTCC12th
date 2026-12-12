@@ -25,7 +25,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 # Program
 
 The timetable is subject to change. (Last update: 12 Dec 2026)<br>
-<b><a href="./JTTCC12_program_v20261211.pdf" target="_blank">Program PDF</a></b>
+<b><a href="./JTTCC12_program_v20261212.pdf" target="_blank">Program PDF</a></b>
 
 ### Day 1 (Friday, 11 December 2026)<br>
 
@@ -209,7 +209,7 @@ Chair: **Masanori Tachikawa** (Yokohama City University, Japan)
 
 #### Oral Session 2-2
 
-Chair: **Yusuke Kanematsu** (Hiroshima University, Japan)
+Chair: **Yukiumi Kita** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
