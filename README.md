@@ -24,7 +24,7 @@ Please fill out this <b>[registration form](https://forms.cloud.microsoft/r/iKvw
 
 # Program
 
-The timetable is subject to change. (Last update: 11 Dec 2026)<br>
+The timetable is subject to change. (Last update: 12 Dec 2026)<br>
 <b><a href="./JTTCC12_program_v20261211.pdf" target="_blank">Program PDF</a></b>
 
 ### Day 1 (Friday, 11 December 2026)<br>
