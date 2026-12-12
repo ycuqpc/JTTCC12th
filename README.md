@@ -178,8 +178,8 @@ Chair: **Yuthana Tantirungrotechai** (Thammasat University, Thailand)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 9:30 | 9:40 | **Opening Remarks**<br>by **Masanori Tachikawa** (Dean, Professor of Graduate School of NanoBioScience, Yokohama City University, Japan) |
-| 9:40 | 9:50 | **Welcome Speech**<br>by **Mitsunori Ikeguchi** (Vice president, Professor of Graduate School of Medical Life Science, Yokohama City University, Japan) |
+| 9:30 | 9:33 | **Opening Remarks**<br>by **Masanori Tachikawa** (Dean, Professor of Graduate School of NanoBioScience, Yokohama City University, Japan) |
+| 9:33 | 9:40 | **Welcome Speech**<br>by **Mitsunori Ikeguchi** (Vice president, Professor of Graduate School of Medical Life Science, Yokohama City University, Japan) |
 
 <!--
 <div style="text-align:left;">
@@ -195,9 +195,9 @@ Chair: **Masanori Tachikawa** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-|  9:50 | 10:15 | **Yusuke Kanematsu** (Hiroshima University, Japan)<br>Theoretical Analysis of Inverse H/D Kinetic Isotopes Effect in H-bonded Heme Oxo Complex |
-| 10:15 | 10:40 | **Tatsuhiro Murakami** (Tokyo Metropolitan University, Japan)<br>Development of Machine Learning Interatomic Potentials for Deep Eutectic Solvents |
-| 10:40 | 11:00 | **Coffee Break (20 min.)** |
+|  9:40 | 10:05 | **Yusuke Kanematsu** (Hiroshima University, Japan)<br>Theoretical Analysis of Inverse H/D Kinetic Isotopes Effect in H-bonded Heme Oxo Complex |
+| 10:05 | 10:30 | **Tatsuhiro Murakami** (Tokyo Metropolitan University, Japan)<br>Development of Machine Learning Interatomic Potentials for Deep Eutectic Solvents |
+| 10:30 | 10:50 | **Coffee Break (20 min.)** |
 
 <!--
 <div style="text-align:left;">
@@ -213,10 +213,10 @@ Chair: **Yukiumi Kita** (Yokohama City University, Japan)
 
 | Start | End   |         |
 | :---: | :---: | :------ |
-| 11:00 | 11:25 | **Taro Udagawa** (Gifu University, Japan)<br>Origin of Divergent H/D Isotope Effects on <sup>31</sup>P NMR Chemical Shifts in Ferrocene Derivatives: A Multicomponent DFT Study |
-| 11:25 | 11:50 | **Kazuaki Kuwahata** (Institute of Science Tokyo, Japan)<br>Theoretical Study of Muoniated Molecules Using PIMD: Importance of Multidimensional Quantum Effects |
-| 11:50 | 12:15 | **Soungmin Bae** (Gifu University, Japan)<br>Nuclear Quantum Effects on Collective Lattice Dynamics and Negative Thermal Expansion |
-| 12:15 | 13:15 | **Lunch Break (60 min.)** |
+| 10:50 | 11:15 | **Taro Udagawa** (Gifu University, Japan)<br>Origin of Divergent H/D Isotope Effects on <sup>31</sup>P NMR Chemical Shifts in Ferrocene Derivatives: A Multicomponent DFT Study |
+| 11:15 | 11:40 | **Kazuaki Kuwahata** (Institute of Science Tokyo, Japan)<br>Theoretical Study of Muoniated Molecules Using PIMD: Importance of Multidimensional Quantum Effects |
+| 11:40 | 12:05 | **Soungmin Bae** (Gifu University, Japan)<br>Nuclear Quantum Effects on Collective Lattice Dynamics and Negative Thermal Expansion |
+| 12:05 | 13:15 | **Lunch Break (70 min.)** |
 
 <!--
 <div style="text-align:left;">
